@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "isRoot": true,
+    "tools": {
+        "jetbrains.resharper.globaltools": {
+            "version": "2025.1.4",
+            "commands": [
+                "jb"
+            ]
+        },
+        "JetBrains.dotCover.CommandLineTools": {
+            "version": "2025.2.0-rc02",
+            "commands": [
+                "dotCover"
+            ]
+        }
+    }
+}
